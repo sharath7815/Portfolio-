@@ -6,7 +6,7 @@
 </head>
 <body>
 
-<h1>Hello, I'm Sharath</h1>
+<h1>Hello, I'm SKY</h1>
 <p>I am a beginner web developer.</p>
 
 <h2>Skills</h2>
