@@ -12,9 +12,9 @@
 <h2>Skills</h2>
 <ul>
   <li>C Programming</li>
-  <li>HTML</li>
+  
 <li>java</li>
-  <li>CSS</li>
+  
 </ul>
 
 <h2>Contact</h2>
